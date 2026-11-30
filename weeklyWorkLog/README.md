@@ -2,7 +2,7 @@
 Jean-Paul KYOKYA — Weekly Work Log (Brag List)
 Repository: kal-kyokya
 Created: {{ 31-May-25 }}
-Updated: {{ 16-Nov-26 }}
+Updated: {{ 30-Nov-26 }}
 -->
 
 # Jean-Paul KYOKYA — Weekly Work Log
@@ -23,6 +23,66 @@ Updated: {{ 16-Nov-26 }}
 
 ---
 
+## Week 79 — Sunday, 29th November 2026
+
+### 🌱 **What Was Worked On**
+
+- **Projects**
+	1. **Football Video Archive Researcher & Clip Scout**: Used my web scraping knowledge/skill, and new learn usage of yt-dlp, ffmpeg and ffprobe to source a constrained set of football clips dating all the way back to the 1950s covering Brazil's Football King Pelé.
+	1. **[Futtech-Django](https://www.futtech.kalkyokya.tech/showcase)**: Gave the coding agent experience a try by duplicating the codebase, adding a 'Ndoto origin story' section to the landig page, reordering the landing page's section, recursively renaming 'Futtech XI' to 'Ndoto', fixing mobile layout breakdowns, refactoring Ndoto frontend page and backend implementation.
+	2. **[Matchday Damage](https://www.youtube.com/@MatchdayDamage)**: (Social media extension of Futtech) kept expanding its video library with humorous edits covering some of the weekend's EPL's big 6 games and Barcelona's UCL fixture, generating 4 videos between Monday and Saturday.
+	3. **[Professional Portfolio Website](https://www.kalkyokya.tech)**: Updated Matchday Damage's section with the addition of a 'video count' metric and the latest values for the section's metrics.
+
+- **Learning & Growth**
+
+- **Job hunting**
+	- Submitted 1 proposal, with a 0% 'viewed by client' rate, got interviewed by none and hired by none, for jobs related to football, sport and game footage analysis/editing.
+
+### 🏆 <b>3 Wins and/or Achievements</b>
+1. Deadball Kanzu maaan, craaazy, long range effort, an assist, energetic sideline banter.
+2. Redesigning the portfolio website, guided by 'great footballer/amazing Software Engineer'.
+3. Overcoming the temptation to ghost upon seeing it rain before Wagenge Sunday's game.
+
+### 🔭 <b>3 Fails & Lessons Learned</b>
+1. **Failure:** Game involvement.<br />
+**Lesson:** Was a bit better this weekend, but still... Gotta work on: 'Uko na tabiya ya kuwatch game.' was said to me by Wagenge's coach. Imma need to keep on repeating to myself one of 'On toes' and/or 'Active, active', all that zoning out ends up getting me caught off guard.
+2. **Failure:** Zongo.<br />
+**Lesson:** Portfolio redesign done, Futtech's refactor completed, gotta proceed with that: 'We got the ChatGPT plus subscription, gotta dedicate 2 hours daily to code generation and whiteboard defense preparation'.
+3. **Failure:** Social conflict.<br />
+**Lesson:** I don't mind friction these days. Is that what 'being a cold mofo' is all about? DLHI, guided by truth, and justice, honestly, sincerely, genuinely "refusing to do things he hates, that's another form of telling the truth"? Well, I don't mind being the vilain. Makes me a hero?
+
+### 🌟 <b>Highlights of the Week</b>
+- <b>Memorable moment / breakthrough / proud event</b>: Sunday's internal game was felt, was experienced, was lived, was pathosed. Tensions, emotions, passions, provocations. We were out there man, and I loved it. First time being on the winning team, first time giving into trash talking on the pitch, first time being a nuisance from the sideline, first assist in one. I now know what it means to give your all for the side you are on, when it comes to internal games.
+- <b>Quote, inspiration, or personal reflection</b>: "Being passionate is not being emotional." — Reflection on Wagenge's sunday internal game. I gave into Pathos. There is no guilt attached to that indulgence. It feels justified. Necessary. Required. That kind of aggression is... just. I'm aggressive. Quite aggressive. I get to channel some of that through football.
+
+---
+
+## 📅 <b>Coming Up Next Week, InshaAllah</b> - November 23rd to 29th 2026
+- [ ] Be done eating by 7PM.
+- [ ] Stay out of bed come [7:35AM](https://www.youtube.com/watch?v=T4H7EC9j6mg).
+- [ ] Ensure 30 minutes, [every day](https://www.youtube.com/shorts/mQcTJdyTFtA) going through the [Hip Mobility Routine for Athletes](https://www.youtube.com/watch?v=x-uNaley_O8).
+- [ ] Complete uploads to [Matchday Damage](https://www.youtube.com/@MatchdayDamage) not more than 24 hours after each game's fulltime.
+- [ ] Average 1 hour a day of German language practice.
+
+---
+
+## 📈 <b>Meta</b>
+| Metric | This Week |
+| ------ | --------- |
+| GitHub Commits | 70 |
+| Job Applications | 1 |
+| Sleep Avg (hrs) | 7 |
+| Total Coding Time (hrs) | 22 |
+| Training Sessions (Football) | 3 |
+
+---
+
+> _“There is no peace for the man who has seen what he could become.” — Epictetus, "DLHI."_
+
+<!-- Let's update the log every Sunday. Let's Go! -->
+
+---
+
 ## Week 78 — Sunday, 22nd November 2026
 
 ### 🌱 **What Was Worked On**
@@ -30,7 +90,7 @@ Updated: {{ 16-Nov-26 }}
 - **Projects**
 	1. **[Professional Portfolio Website](https://www.kalkyokya.tech)**: Convert all JPEG, JPG and PNG images to '.webp', after redesigning the website for adherence to web design advice 'received' from [here](https://www.youtube.com/watch?v=DuowDNn3TNc) as I added my Upwork profile, Matchday Damage's YouTube profile and a Google Drive folder containing client's video edits, as well as, numbers and figures associated with Upwork and YouTube.
 	1. **[Futtech-Django](https://www.futtech.kalkyokya.tech/showcase)**: Reach the pre-build stage following the repository's complete audit after having refactored all frontend's pages and only requiring refactor of tests and browser configurations.
-	2. **[Futtech-Django](https://www.futtech.kalkyokya.tech/showcase)**: Kept expanding the [Matchday Damage](https://www.youtube.com/@MatchdayDamage) video library (The social media extension of Futtech), with humorous edits covering the weekend's EPL's top 6 games and Barcelona's last La Liga fixture before the november international break, generating 7 videos between Monday and Sunday.
+	2. **[Matchday Damage](https://www.youtube.com/@MatchdayDamage)**: Kept expanding the Matchday Damage video library (The social media extension of Futtech), with humorous edits covering Spain's international break game against England from a Barcelona fan's perspective, the weekend's EPL's big 6 games, and Barcelona's La Liga fixture, generating 7 videos between Monday and Sunday.
 
 - **Learning & Growth**
 	1. Monday afternoon, having refactored the styling and logic residing inside the same directory, I looked up the structure of ['git add; git commit; git push'](https://www.google.com/search?q=git+add+git+commit+git+push), a series of command for which I have written a script and therefore have not manually written in a while. This was so that I have two different commits for each file.
@@ -100,7 +160,7 @@ Updated: {{ 16-Nov-26 }}
 
 - **Projects**
 	1. **[Futtech-Django](https://www.futtech.kalkyokya.tech/showcase)**: Progressed with the repository's complete audit and refactored all frontend's configuration files, styling module, as well as React components and contexts.
-	2. **[Futtech-Django](https://www.futtech.kalkyokya.tech/showcase)**: Kept expanding the [Matchday Damage](https://www.youtube.com/@MatchdayDamage) video library (The social media extension of Futtech), with humorous edits covering the weekend's EPL's top 6 games and Barcelona's last La Liga fixture before the november international break, generating 2 videos between Monday and Sunday (all of them on Monday).
+	2. **[Matchday Damage](https://www.youtube.com/@MatchdayDamage)**: Kept expanding the Matchday Damage video library (The social media extension of Futtech), with humorous edits covering the weekend's EPL's big 6 games and Barcelona's last La Liga fixture before the november international break, generating 2 videos between Monday and Sunday (all of them on Monday).
 
 - **Learning & Growth**
 	1. Started on Monday with a long awaited exposure to [The /wayfinder Skill by Matt Pocock](https://www.aihero.dev/skills-wayfinder), initially through [this YouTube video by M. Pocock himself](https://www.youtube.com/watch?v=F3lL98Pj90o).
@@ -176,7 +236,7 @@ Updated: {{ 16-Nov-26 }}
 - **Projects**
 	1. **Content & Social Media Manager for Football Podcast**: Week 5 (Final week) of working with [Matchday Tribunal](https://www.youtube.com/@MatchdayTribunal). This week seeing the completion of 2 video projects and the submission of a preliminary quantitative report from the YouTube page's audit done over 3 days.
 	2. **[Futtech-Django](https://www.futtech.kalkyokya.tech/showcase)**: Began a complete project audit and polised up the backend's auth throttling rate, tenant domains, data validation, and more.
-	3. **[Futtech-Django](https://www.futtech.kalkyokya.tech/showcase)**: Kept expanding the [Matchday Damage](https://www.youtube.com/@MatchdayDamage) video library (The social media extension of Futtech), with humorous edits covering the Ballon D'Or, the weekend's EPL's top 6 games and both Barcelona's UCL and La Liga fixtures, generating 9 videos between Monday and Sunday.
+	3. **[Matchday Damage](https://www.youtube.com/@MatchdayDamage)**: Kept expanding the Matchday Damage video library (The social media extension of Futtech), with humorous edits covering the Ballon D'Or, the weekend's EPL's big 6 games and both Barcelona's UCL and La Liga fixtures, generating 9 videos between Monday and Sunday.
 
 - **Learning & Growth**
 	1. Starting Tuesday afternoon, after having regained access to Codex Cloud via subscription to ChatGPT plus, I had to loo up [god classes](https://www.google.com/search?q=god+class+programming) and [fat views](https://www.google.com/search?q=fat+views+programming), 2 programming concepts tied to the refactor of the Django backend structure I was undertaking.
@@ -243,7 +303,7 @@ Updated: {{ 16-Nov-26 }}
 
 - **Projects**
 	1. **Content & Social Media Manager for Football Podcast**: Week 4 of working with [Matchday Tribunal](https://www.youtube.com/@MatchdayTribunal), this week seeing the completion of 5 video projects covering targeted segment of the ~100 minute-long podcast episode recorded over the weekend.
-	2. **[Futtech-Django](https://www.futtech.kalkyokya.tech/showcase)**: Kept expanding the [Matchday Damage](https://www.youtube.com/@MatchdayDamage) video library (The social media extension of Futtech), with humorous edits covering the Ballon D'Or, the weekend's EPL's top 6 games and both Barcelona's UCL and La Liga fixtures, generating 6 videos between Monday and Tuesday.
+	2. **[Matchday Damage](https://www.youtube.com/@MatchdayDamage)**: Kept expanding the Matchday Damage video library (The social media extension of Futtech), with humorous edits covering the Ballon D'Or, the weekend's EPL's big 6 games and both Barcelona's UCL and La Liga fixtures, generating 6 videos between Monday and Tuesday.
 
 - **Learning & Growth**
 	1. Thursday night, during a week where most of the learning was practical thanks to the amount of video editing and football training hours, I encountered {[this YouTube video](https://www.youtube.com/watch?v=dUbLFVncCzk) discussing fitness and mentioning an "super serious" approach I have, thus far, taken in the gym.
@@ -303,7 +363,7 @@ Updated: {{ 16-Nov-26 }}
 
 - **Projects**
 	1. **Content & Social Media Manager for Football Podcast**: Week 3 of working with [Matchday Tribunal](https://www.youtube.com/@MatchdayTribunal), this week seeing the completion of 4 video projects covering the ~2 hour-long podcast episode recorded over the weekend.
-	2. **[Futtech-Django](https://www.futtech.kalkyokya.tech/showcase)**: Revised implementation of Futtech Cloud's page displaying a notification informing users of the Demo states of the feature, as well as the mobile hamburger menu that unneccesarily stretched the UI. Also, kept expanding the [Matchday Damage](https://www.youtube.com/@MatchdayDamage) video library (The social media extension of Futtech) with humorous edits covering the weekend's EPL's top 6 games and both Barcelona's UCL and La Liga fixtures.
+	2. **[Futtech-Django](https://www.futtech.kalkyokya.tech/showcase)**: Revised implementation of Futtech Cloud's page displaying a notification informing users of the Demo states of the feature, as well as the mobile hamburger menu that unneccesarily stretched the UI. Also, kept expanding the [Matchday Damage](https://www.youtube.com/@MatchdayDamage) video library (The social media extension of Futtech) with humorous edits covering the weekend's EPL's big 6 games and both Barcelona's UCL and La Liga fixtures.
 
 - **Learning & Growth**
 	1. Monday noon, as I sought to overcome Codex Cloud only being available for Pro users, I learned that my laptop is running an old version of windows that doesn't support ChatGPT for windows.
@@ -364,7 +424,7 @@ Updated: {{ 16-Nov-26 }}
 
 - **Projects**
 	1. **Content & Social Media Manager for Football Podcast**: Week 2 of working with [Matchday Tribunal](https://www.youtube.com/@MatchdayTribunal), this week seeing the completion of 5 video projects covering the ~2 hour-long podcast episode recorded over the weekend.
-	2. **[Futtech-Django](https://www.futtech.kalkyokya.tech/showcase)**: Ensured Futtech Cloud's page displays a notification informing users of the Demo states of the feature. Also, kept expanding the [Matchday Damage](https://www.youtube.com/@MatchdayDamage) video library (The social media extension of Futtech) with humorous edits covering the weekend's EPL's top 6 games and both Barcelona's UCL and La Liga fixtures.
+	2. **[Futtech-Django](https://www.futtech.kalkyokya.tech/showcase)**: Ensured Futtech Cloud's page displays a notification informing users of the Demo states of the feature. Also, kept expanding the [Matchday Damage](https://www.youtube.com/@MatchdayDamage) video library (The social media extension of Futtech) with humorous edits covering the weekend's EPL's big 6 games and both Barcelona's UCL and La Liga fixtures.
 
 - **Learning & Growth**
 	1. Starting on Tuesday morning, looking up the [meaning of a Ledger in FinTech](https://www.google.com/search?q=ledger+meaning+in+fintech) guided my thinking as I sought to reinforce Zongo's mental model.
@@ -425,7 +485,7 @@ Updated: {{ 16-Nov-26 }}
 ### 🌱 **What Was Worked On**
 
 - **Projects**
-	1. **[Futtech-Django](https://www.futtech.kalkyokya.tech/showcase)**: Expanded the social media extension of Futtech: [Matchday Damage](https://www.youtube.com/@MatchdayDamage)'s video list with humorous edits covering the weekend's EPL's top 6 games.
+	1. **[Futtech-Django](https://www.futtech.kalkyokya.tech/showcase)**: Expanded the social media extension of Futtech: [Matchday Damage](https://www.youtube.com/@MatchdayDamage)'s video list with humorous edits covering the weekend's EPL's big 6 games.
 	2. **Content & Social Media Manager for Football Podcast**: Generated a football-related, Youtube shorts-like, short form video edit on how to beat Arsenal; marrying Matchday Damage's style to the podcast environment of [Matchday Tribunal](https://www.youtube.com/@MatchdayTribunal).
 
 - **Learning & Growth**
@@ -552,7 +612,7 @@ Updated: {{ 16-Nov-26 }}
 ### 🌱 **What Was Worked On**
 
 - **Projects**
-	1. **[Futtech-Django](https://www.futtech.kalkyokya.tech/showcase)**: Expanded the social media extension of Futtech: [Matchday Damage](https://www.youtube.com/@MatchdayDamage)'s video list with humorous edits covering both the EPL's top 6 and FC Barcelona, as well as Spain's first international break game, from a Barcelona fan's perspective.
+	1. **[Futtech-Django](https://www.futtech.kalkyokya.tech/showcase)**: Expanded the social media extension of Futtech: [Matchday Damage](https://www.youtube.com/@MatchdayDamage)'s video list with humorous edits covering both the EPL's big 6 and FC Barcelona, as well as Spain's first international break game, from a Barcelona fan's perspective.
 
 - **Learning & Growth**
 	1. Thursday afternoon, in a week dominated by video editing workflows, I set on traversing [Zongo](https://github.com/MutabPato/Zongo_v2) and ensuring my access as a contributor was up and running; this led to a false commits that prompted me to look up [How to delete a git commit](https://www.google.com/search?q=delete+git+commit).
