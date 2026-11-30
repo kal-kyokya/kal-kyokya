@@ -44,7 +44,7 @@ Updated: {{ 30-Nov-26 }}
 	8. This was followed by clarification of a concern I had regarding [addition of the line break using the 'echo' command](https://www.google.com/search?q=new+line+in+echo+command).
 
 - **Job hunting**
-	- Submitted 1 proposal, with a 0% 'viewed by client' rate, got interviewed by none and hired by none, for jobs related to football, sport and game footage analysis/editing.
+	- Received 2 invitations, submitted 1 proposal, with a 100% 'viewed by client' rate, got interviewed by one, hired by one, for jobs related to football, sport and game footage analysis/editing.
 
 ### 🏆 <b>3 Wins and/or Achievements</b>
 1. Deadball Kanzu maaan, craaazy, long range effort, an assist, energetic sideline banter.
