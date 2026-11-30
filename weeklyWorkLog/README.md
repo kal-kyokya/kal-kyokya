@@ -85,7 +85,7 @@ Updated: {{ 30-Nov-26 }}
 
 ---
 
-> _“There is no peace for the man who has seen what he could become.” — Epictetus, "DLHI."_
+> _“There's people that win at winning... You cannot come back the same. You have to come back different. You have to come back better... Winning wants you to be different.” — Tim Grover, "The Price of Winning."_
 
 <!-- Let's update the log every Sunday. Let's Go! -->
 
