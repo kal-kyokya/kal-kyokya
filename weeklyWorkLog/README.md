@@ -34,6 +34,14 @@ Updated: {{ 30-Nov-26 }}
 	3. **[Professional Portfolio Website](https://www.kalkyokya.tech)**: Updated Matchday Damage's section with the addition of a 'video count' metric and the latest values for the section's metrics.
 
 - **Learning & Growth**
+	1. Started the week with an investigation of [regression tests](https://www.google.com/search?q=regression+test+programming), a concept I only understand today, given that my search on that particular day was centered around the implementation of such test, rather than an overview of the concept itself.
+	2. Tuesday afternoon saw me attend a online meeting with Zongo's Lead Executive during which I was led to download, install, run and utilize [Tailscale for Windows](https://tailscale.com/download/windows), in order to access server resources required for completion of the project.
+	3. It was also displayed to me how usage of [Coolify](https://www.google.com/search?q=coolify+overview) streamlines deployment of code changes, handle Docker image updation and provides a colorful GUI that beautifies the programming experience.
+	4. Wednesday Nov. 25th, early morning marks the day I first tried using a coding agent. I made a point to approve every single 'run command xyz' request made by the agent and ensure I still stay on top of things. With the need to learn about the ['ripgrep' command](https://www.google.com/search?q=ripgrep) getting elicited from my read of the set of first few commands I was prompted to approve.
+	5. This was quickly succeeded by a loookup of ['sed' used to print specific file lines](https://www.google.com/search?q=sed+read+specific+line+from+file) as that use case was present in a noticeable number of the agent's approval requests.
+	6. Wednesday afternoon, had me look into ['yt-dlp'](https://www.google.com/search?q=yt-dlp), the software package, introduced to me by the latest upwork client I am working with, used to extract specific sections of publicly available MP4 files.
+	7. Thursday very early morning had me look into the meaning of [Vintage SD footage](https://www.google.com/search?q=vintage+sd+footage).
+	8. This was followed by clarification of a concern I had regarding [addition of the line break using the 'echo' command](https://www.google.com/search?q=new+line+in+echo+command).
 
 - **Job hunting**
 	- Submitted 1 proposal, with a 0% 'viewed by client' rate, got interviewed by none and hired by none, for jobs related to football, sport and game footage analysis/editing.
