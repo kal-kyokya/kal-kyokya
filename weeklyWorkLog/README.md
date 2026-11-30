@@ -47,9 +47,9 @@ Updated: {{ 30-Nov-26 }}
 	- Received 2 invitations, submitted 1 proposal, with a 100% 'viewed by client' rate, got interviewed by one, hired by one, for jobs related to football, sport and game footage analysis/editing.
 
 ### 🏆 <b>3 Wins and/or Achievements</b>
-1. Deadball Kanzu maaan, craaazy, long range effort, an assist, energetic sideline banter.
-2. Redesigning the portfolio website, guided by 'great footballer/amazing Software Engineer'.
-3. Overcoming the temptation to ghost upon seeing it rain before Wagenge Sunday's game.
+1. Finishing November on a run of goal contributions across every weekend I showed up.
+2. Getting my first football-related job heavily reliant on Software Engineering knowledge.
+3. Showing up for a congolese football team, being handed the #10, and scoring a right flank, outside the box, half-volley, top left bin goal.
 
 ### 🔭 <b>3 Fails & Lessons Learned</b>
 1. **Failure:** Game involvement.<br />
