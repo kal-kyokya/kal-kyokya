@@ -29,7 +29,7 @@ Updated: {{ 30-Nov-26 }}
 
 - **Projects**
 	1. **Football Video Archive Researcher & Clip Scout**: Used my web scraping knowledge/skill, and new learn usage of yt-dlp, ffmpeg and ffprobe to source a constrained set of football clips dating all the way back to the 1950s covering Brazil's Football King Pelé.
-	1. **[Futtech-Django](https://www.futtech.kalkyokya.tech/showcase)**: Gave the coding agent experience a try by duplicating the codebase, adding a 'Ndoto origin story' section to the landig page, reordering the landing page's section, recursively renaming 'Futtech XI' to 'Ndoto', fixing mobile layout breakdowns, refactoring Ndoto frontend page and backend implementation.
+	1. **[Futtech-Django](https://www.futtech.kalkyokya.tech/showcase)**: After a disappointing repository audit and refactor by Codex Cloud, a rollback to Futtech's last stable version, and exposure to industry-involved Software Engineer, I gave the coding agent experience a try by duplicating the codebase, adding a 'Ndoto origin story' section to the landig page, reordering the landing page's section, recursively renaming 'Futtech XI' to 'Ndoto', fixing mobile layout breakdowns, refactoring Ndoto's frontend page and backend implementation.
 	2. **[Matchday Damage](https://www.youtube.com/@MatchdayDamage)**: (Social media extension of Futtech) kept expanding its video library with humorous edits covering some of the weekend's EPL's big 6 games and Barcelona's UCL fixture, generating 4 videos between Monday and Saturday.
 	3. **[Professional Portfolio Website](https://www.kalkyokya.tech)**: Updated Matchday Damage's section with the addition of a 'video count' metric and the latest values for the section's metrics.
 
@@ -77,11 +77,11 @@ Updated: {{ 30-Nov-26 }}
 ## 📈 <b>Meta</b>
 | Metric | This Week |
 | ------ | --------- |
-| GitHub Commits | 70 |
-| Job Applications | 1 |
+| GitHub Commits | 75 |
+| Job Applications |3 |
 | Sleep Avg (hrs) | 7 |
-| Total Coding Time (hrs) | 22 |
-| Training Sessions (Football) | 3 |
+| Total Coding Time (hrs) | 8 |
+| Training Sessions (Football) | 2 |
 
 ---
 
