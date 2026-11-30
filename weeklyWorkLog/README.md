@@ -60,8 +60,8 @@ Updated: {{ 30-Nov-26 }}
 **Lesson:** I lack a certain level of refiend agression when it comes to 50-50s, I saw myself take a bad touch, poorly carry the ball, get bounced off the ball many a times. Let's hit the weight room, get stronger, faster and condition ourselves to dominate the 50 situations.
 
 ### 🌟 <b>Highlights of the Week</b>
-- <b>Memorable moment / breakthrough / proud event</b>: Sunday's internal game was felt, was experienced, was lived, was pathosed. Tensions, emotions, passions, provocations. We were out there man, and I loved it. First time being on the winning team, first time giving into trash talking on the pitch, first time being a nuisance from the sideline, first assist in one. I now know what it means to give your all for the side you are on, when it comes to internal games.
-- <b>Quote, inspiration, or personal reflection</b>: "Being passionate is not being emotional." — Reflection on Wagenge's sunday internal game. I gave into Pathos. There is no guilt attached to that indulgence. It feels justified. Necessary. Required. That kind of aggression is... just. I'm aggressive. Quite aggressive. I get to channel some of that through football.
+- <b>Memorable moment / breakthrough / proud event</b>: My cardio is decent. Yes, tt can use some work, but in comparison to other people, I have it in my tank to go 90+ minutes of football. Playing both on saturday and sunday and noticing gentlemen gasping for air or having jiggly bellies should have me saying 'AlhamduliAllah'.
+- <b>Quote, inspiration, or personal reflection</b>: "Learning code is like learning assembly, it's a thing of the past." — Jokingly said by a Mercedes owning tech bro from Wagenge. Watching Zongo's Lead Executive go about the business of prompting an AI coding agent with words, templates, skills and modes, generating code, polishing product features, deploying changes. Inspirational. The speed at which he moved from idea to execution is one I never was exposed to. I have to watch myself over the next 4-5 weeks, and see what effect that has on my approach to learning about Software Engineering.
 
 ---
 
