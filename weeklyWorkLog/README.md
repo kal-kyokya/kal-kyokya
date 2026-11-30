@@ -65,9 +65,9 @@ Updated: {{ 30-Nov-26 }}
 
 ---
 
-## 📅 <b>Coming Up Next Week, InshaAllah</b> - November 23rd to 29th 2026
+## 📅 <b>Coming Up Next Week, InshaAllah</b> - November 30th to December 6th 2026
 - [ ] Be done eating by 7PM.
-- [ ] Stay out of bed come [7:35AM](https://www.youtube.com/watch?v=T4H7EC9j6mg).
+- [ ] Stay out of bed come [7:05AM](https://www.youtube.com/watch?v=T4H7EC9j6mg).
 - [ ] Ensure 30 minutes, [every day](https://www.youtube.com/shorts/mQcTJdyTFtA) going through the [Hip Mobility Routine for Athletes](https://www.youtube.com/watch?v=x-uNaley_O8).
 - [ ] Complete uploads to [Matchday Damage](https://www.youtube.com/@MatchdayDamage) not more than 24 hours after each game's fulltime.
 - [ ] Average 1 hour a day of German language practice.
