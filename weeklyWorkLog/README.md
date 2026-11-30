@@ -49,15 +49,15 @@ Updated: {{ 30-Nov-26 }}
 ### 🏆 <b>3 Wins and/or Achievements</b>
 1. Finishing November on a run of goal contributions across every weekend I showed up.
 2. Getting my first football-related job heavily reliant on Software Engineering knowledge.
-3. Showing up for a congolese football team, being handed the #10, and scoring a right flank, outside the box, half-volley, top left bin goal.
+3. Showing up, before everyone else, for a congolese football team, 'taking my soul' by run laps on laps until the team showed up, being handed the #10, and scoring a right flank, outside the box, half-volley, top left bin goal.
 
 ### 🔭 <b>3 Fails & Lessons Learned</b>
 1. **Failure:** Game involvement.<br />
-**Lesson:** Was a bit better this weekend, but still... Gotta work on: 'Uko na tabiya ya kuwatch game.' was said to me by Wagenge's coach. Imma need to keep on repeating to myself one of 'On toes' and/or 'Active, active', all that zoning out ends up getting me caught off guard.
+**Lesson:** A second week of growth in this domain, Sunday's game with Wagenge seeing me reaching my highest level of game involvement. Was a bit better this weekend, but still... Gotta work on: 'Uko na tabiya ya kuwatch game.' was said to me by Wagenge's coach. Imma need to keep on repeating to myself one of 'On toes' and/or 'Active, active', all that zoning out ends up getting me caught off guard.
 2. **Failure:** Zongo.<br />
-**Lesson:** Portfolio redesign done, Futtech's refactor completed, gotta proceed with that: 'We got the ChatGPT plus subscription, gotta dedicate 2 hours daily to code generation and whiteboard defense preparation'.
-3. **Failure:** Social conflict.<br />
-**Lesson:** I don't mind friction these days. Is that what 'being a cold mofo' is all about? DLHI, guided by truth, and justice, honestly, sincerely, genuinely "refusing to do things he hates, that's another form of telling the truth"? Well, I don't mind being the vilain. Makes me a hero?
+**Lesson:** I am prioritizing Futtech. I acquired new knowledge in the usage of ai coding agents but dedicated hours towards polishing Futtech, rather than getting started with Zongo. Yeah, gotta proceed with: 'We got the ChatGPT plus subscription, gotta dedicate 2 hours daily to code generation and whiteboard defense preparation'.
+3. **Failure:** 50-50s.<br />
+**Lesson:** I lack a certain level of refiend agression when it comes to 50-50s, I saw myself take a bad touch, poorly carry the ball, get bounced off the ball many a times. Let's hit the weight room, get stronger, faster and condition ourselves to dominate the 50 situations.
 
 ### 🌟 <b>Highlights of the Week</b>
 - <b>Memorable moment / breakthrough / proud event</b>: Sunday's internal game was felt, was experienced, was lived, was pathosed. Tensions, emotions, passions, provocations. We were out there man, and I loved it. First time being on the winning team, first time giving into trash talking on the pitch, first time being a nuisance from the sideline, first assist in one. I now know what it means to give your all for the side you are on, when it comes to internal games.
