@@ -2,7 +2,7 @@
 Jean-Paul KYOKYA — Weekly Work Log (Brag List)
 Repository: kal-kyokya
 Created: {{ 31-May-25 }}
-Updated: {{ 30-Nov-26 }}
+Updated: {{ 07-Dec-26 }}
 -->
 
 # Jean-Paul KYOKYA — Weekly Work Log
@@ -33,14 +33,11 @@ Updated: {{ 30-Nov-26 }}
 	3. **[Matchday Damage](https://www.youtube.com/@MatchdayDamage)**: (Social media extension of Futtech)kept expanding its video library with humorous edits covering the weekday and weekend's EPL's big 6 games and Barcelona's UCL fixture, my most voluminous week yet, generating 17 videos between Monday and Sunday.
 
 - **Learning & Growth**
-	1. Started the week with an investigation of [regression tests](https://www.google.com/search?q=regression+test+programming), a concept I only understand today, given that my search on that particular day was centered around the implementation of such test, rather than an overview of the concept itself.
-	2. Tuesday afternoon saw me attend a online meeting with Zongo's Lead Executive during which I was led to download, install, run and utilize [Tailscale for Windows](https://tailscale.com/download/windows), in order to access server resources required for completion of the project.
-	3. It was also displayed to me how usage of [Coolify](https://www.google.com/search?q=coolify+overview) streamlines deployment of code changes, handle Docker image updation and provides a colorful GUI that beautifies the programming experience.
-	4. Wednesday Nov. 25th, early morning marks the day I first tried using a coding agent. I made a point to approve every single 'run command xyz' request made by the agent and ensure I still stay on top of things. With the need to learn about the ['ripgrep' command](https://www.google.com/search?q=ripgrep) getting elicited from my read of the set of first few commands I was prompted to approve.
-	5. This was quickly succeeded by a loookup of ['sed' used to print specific file lines](https://www.google.com/search?q=sed+read+specific+line+from+file) as that use case was present in a noticeable number of the agent's approval requests.
-	6. Wednesday afternoon, had me look into ['yt-dlp'](https://www.google.com/search?q=yt-dlp), the software package, introduced to me by the latest upwork client I am working with, used to extract specific sections of publicly available MP4 files.
-	7. Thursday very early morning had me look into the meaning of [Vintage SD footage](https://www.google.com/search?q=vintage+sd+footage).
-	8. This was followed by clarification of a concern I had regarding [addition of the line break using the 'echo' command](https://www.google.com/search?q=new+line+in+echo+command).
+	1. Earliest noteworthy learning was done on Friday afternoon as I finalized the Football Video Archive project of the week and had to run a `mv -vn` command using "{}" to create a set of files-to-be-moved but didn't understand [what the 'v' and 'n' do](https://www.google.com/search?q=man+mv+linux).
+	2. Later on in the evening, I investigated the implementation of Futtech's load spinner [animation using key frame and transform attributes in CSS](https://www.google.com/search?q=key+frame+transform+rotate+css+animations).
+	3. This brought about the need to invest at least 30 minutes on YouTube looking into [CSS animations](https://www.youtube.com/results?search_query=key+frame+transform+rotate+css+animations).
+	4. I tinkered around with the ideas acquired from both the load spinner implementation and YouTube tutorials inside [the w3schools CSS tester](https://www.google.com/search?q=w3schools+css+tester), formally known as [CSS Online Editor (Compiler)](https://www.w3schools.com/css/tryit.asp?filename=trycss_editor).
+	5. [This blog](https://torrentfreak.com/1shows-and-streamex-shut-down-as-ace-seeks-their-operators-identities/) informed me of the politics behind streaming sites, with [The MPA](https://www.google.com/search?q=the+mpa) being an important actor as far as seeking the identities of operators of those sites are concerned.
 
 - **Job hunting**
 	- Received 2 invitations, submitted 1 proposal, with a 100% 'viewed by client' rate, got interviewed by one, hired by one, for jobs related to football, sport and game footage analysis/editing.
