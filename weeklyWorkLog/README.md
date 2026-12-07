@@ -40,7 +40,7 @@ Updated: {{ 07-Dec-26 }}
 	5. [This blog](https://torrentfreak.com/1shows-and-streamex-shut-down-as-ace-seeks-their-operators-identities/) informed me of the politics behind streaming sites, with [The MPA](https://www.google.com/search?q=the+mpa) being an important actor as far as seeking the identities of operators of those sites are concerned.
 
 - **Job hunting**
-	- Received 2 invitations, submitted 1 proposal, with a 100% 'viewed by client' rate, got interviewed by one, hired by one, for jobs related to football, sport and game footage analysis/editing.
+	- Submitted 0 proposals, with a 0% 'viewed by client' rate, got interviewed by none, hired by none, for jobs related to football, sport and game footage analysis/editing.
 
 ### 🏆 <b>3 Wins and/or Achievements</b>
 1. Finishing November on a run of goal contributions across every weekend I showed up.
