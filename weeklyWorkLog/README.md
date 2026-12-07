@@ -61,7 +61,7 @@ Updated: {{ 07-Dec-26 }}
 
 ---
 
-## 📅 <b>Coming Up Next Week, InshaAllah</b> - November 30th to December 6th 2026
+## 📅 <b>Coming Up Next Week, InshaAllah</b> - December 7th to 13th 2026
 - [ ] Be done eating by 7PM.
 - [ ] Stay out of bed come [7:05AM](https://www.youtube.com/watch?v=T4H7EC9j6mg).
 - [ ] Ensure 30 minutes, [every day](https://www.youtube.com/shorts/mQcTJdyTFtA) going through the [Hip Mobility Routine for Athletes](https://www.youtube.com/watch?v=x-uNaley_O8).
