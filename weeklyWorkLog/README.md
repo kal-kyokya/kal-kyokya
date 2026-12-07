@@ -43,9 +43,9 @@ Updated: {{ 07-Dec-26 }}
 	- Submitted 0 proposals, with a 0% 'viewed by client' rate, got interviewed by none, hired by none, for jobs related to football, sport and game footage analysis/editing.
 
 ### 🏆 <b>3 Wins and/or Achievements</b>
-1. Finishing November on a run of goal contributions across every weekend I showed up.
-2. Getting my first football-related job heavily reliant on Software Engineering knowledge.
-3. Showing up, before everyone else, for a congolese football team, 'taking my soul' by run laps on laps until the team showed up, being handed the #10, and scoring a right flank, outside the box, half-volley, top left bin goal.
+1. Successfully handling the demands of Football Archival work, Matchday Damage's edits and Futtech refactor. Couldn't afford to be idle.
+2. Being bolder on the pitch and finding it easy to cut to my right when facing the right back.
+3. 2.4M request granted from QLF. Gotta be ahead of the curve and trade my time to cover more of the future.
 
 ### 🔭 <b>3 Fails & Lessons Learned</b>
 1. **Failure:** Game involvement.<br />
