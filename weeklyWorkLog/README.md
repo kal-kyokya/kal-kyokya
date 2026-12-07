@@ -44,7 +44,7 @@ Updated: {{ 07-Dec-26 }}
 
 ### 🏆 <b>3 Wins and/or Achievements</b>
 1. Successfully handling the demands of Football Archival work, Matchday Damage's edits and Futtech refactor. Couldn't afford to be idle.
-2. Being bolder on the pitch and finding it easy to cut to my right when facing the right back.
+2. Being bolder on the pitch and finding it easy to cut to my right, when facing the right back.
 3. 2.4M request granted from QLF. Gotta be ahead of the curve and trade my time to cover more of the future.
 
 ### 🔭 <b>3 Fails & Lessons Learned</b>
@@ -56,8 +56,8 @@ Updated: {{ 07-Dec-26 }}
 **Lesson:** "Lowering one's gaze or Avoidance?" I've had moments where I couldn't tell these apart. I question my approach to the social from a "Minimum amount of interaction, maximum impact" lense. Doing less or avoiding to "do", to "be", maybe even to "feel"?.
 
 ### 🌟 <b>Highlights of the Week</b>
-- <b>Memorable moment / breakthrough / proud event</b>: My cardio is decent. Yes, tt can use some work, but in comparison to other people, I have it in my tank to go 90+ minutes of football. Playing both on saturday and sunday and noticing gentlemen gasping for air or having jiggly bellies should have me saying 'AlhamduliAllah'.
-- <b>Quote, inspiration, or personal reflection</b>: "Learning code is like learning assembly, it's a thing of the past." — Jokingly said by a Mercedes owning tech bro from Wagenge. Watching Zongo's Lead Executive go about the business of prompting an AI coding agent with words, templates, skills and modes, generating code, polishing product features, deploying changes. Inspirational. The speed at which he moved from idea to execution is one I never was exposed to. I have to watch myself over the next 4-5 weeks, and see what effect that has on my approach to learning about Software Engineering.
+- <b>Memorable moment / breakthrough / proud event</b>: Attempting the dead ball sombrero, yet again, as well as taking on 1, 2, 3, 4 people as I made a solo run towards goal, during our final Wagenge game of the year 2026.
+- <b>Quote, inspiration, or personal reflection</b>: "Express yourself." — Coach Kirubi, 2026. Wagenge provided me with the platform to get better at 11-a-side football. I seek to be around for at least 2 years, InshaAllah, I will get to grow ever so closer to being "a great footballer and an amazing software engineer".
 
 ---
 
