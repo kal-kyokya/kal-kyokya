@@ -81,7 +81,7 @@ Updated: {{ 07-Dec-26 }}
 
 ---
 
-> _“There's people that win at winning... You cannot come back the same. You have to come back different. You have to come back better... Winning wants you to be different.” — Tim Grover, "The Price of Winning."_
+> _“The price you will pay for not winning is infinitely greater than the price you will ever pay to win.” — Tim Grover, "The Price of Winning."_
 
 <!-- Let's update the log every Sunday. Let's Go! -->
 
