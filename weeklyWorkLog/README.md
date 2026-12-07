@@ -48,12 +48,12 @@ Updated: {{ 07-Dec-26 }}
 3. 2.4M request granted from QLF. Gotta be ahead of the curve and trade my time to cover more of the future.
 
 ### 🔭 <b>3 Fails & Lessons Learned</b>
-1. **Failure:** Game involvement.<br />
-**Lesson:** A second week of growth in this domain, Sunday's game with Wagenge seeing me reaching my highest level of game involvement. Was a bit better this weekend, but still... Gotta work on: 'Uko na tabiya ya kuwatch game.' was said to me by Wagenge's coach. Imma need to keep on repeating to myself one of 'On toes' and/or 'Active, active', all that zoning out ends up getting me caught off guard.
-2. **Failure:** Zongo.<br />
-**Lesson:** I am prioritizing Futtech. I acquired new knowledge in the usage of ai coding agents but dedicated hours towards polishing Futtech, rather than getting started with Zongo. Yeah, gotta proceed with: 'We got the ChatGPT plus subscription, gotta dedicate 2 hours daily to code generation and whiteboard defense preparation'.
-3. **Failure:** 50-50s.<br />
-**Lesson:** I lack a certain level of refiend agression when it comes to 50-50s, I saw myself take a bad touch, poorly carry the ball, get bounced off the ball many a times. Let's hit the weight room, get stronger, faster and condition ourselves to dominate the 50 situations.
+1. **Failure:** Zongo.<br />
+**Lesson:** Still on that: "I am prioritizing Futtech. I acquired new knowledge in the usage of ai coding agents but dedicated hours towards polishing Futtech, rather than getting started with Zongo. Yeah, gotta proceed with: 'We got the ChatGPT plus subscription, gotta dedicate 2 hours daily to code generation and whiteboard defense preparation'".
+2. **Failure:** 50-50s.<br />
+**Lesson:** Still on that: "I lack a certain level of refined agression when it comes to 50-50s (I don't fully commit), I saw myself take a bad touch, poorly carry the ball, get bounced off the ball many a times. Let's hit the weight room, get stronger, faster and condition ourselves to dominate the 50 situations".
+3. **Failure:** Avoidance.<br />
+**Lesson:** "Lowering one's gaze or Avoidance?" I've had moments where I couldn't tell these apart. I question my approach to the social from a "Minimum amount of interaction, maximum impact" lense. Doing less or avoiding to "do", to "be", maybe even to "feel"?.
 
 ### 🌟 <b>Highlights of the Week</b>
 - <b>Memorable moment / breakthrough / proud event</b>: My cardio is decent. Yes, tt can use some work, but in comparison to other people, I have it in my tank to go 90+ minutes of football. Playing both on saturday and sunday and noticing gentlemen gasping for air or having jiggly bellies should have me saying 'AlhamduliAllah'.
