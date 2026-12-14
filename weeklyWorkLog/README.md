@@ -23,6 +23,71 @@ Updated: {{ 07-Dec-26 }}
 
 ---
 
+## Week 81 — Sunday, 13th December 2026
+
+### 🌱 **What Was Worked On**
+
+- **Projects**
+	1. **Football Video Archive Researcher & Clip Scout**: Began a new contract extension reliant on my web scraping knowledge/skill, and new learn usage of yt-dlp, ffmpeg & ffprobe to source a constrained set of football clips covering Lamine Yamal's journey with Barcelona and Spain from late 2023 to december 2026.
+	2. **[Futtech-Django](https://www.futtech.kalkyokya.tech/showcase)**: Compiled the Wagenge adventure into an 'under 60 seconds' video capturing Fimbu celebrations, a 6-man take on during 'Game ya Nyama', and moments collected during the Kakamega 3 day trip, as well as sunday's outing with the team.
+	3. **[Matchday Damage](https://www.youtube.com/@MatchdayDamage)** — Social media extension of Futtech: kept expanding its video library with humorous edits covering the weekday and weekend's EPL's big 6 games and Barcelona's UCL and LaLiga fixture, generating 6 videos between Monday and Sunday.
+	4. **Zongo**: Began deployment of the project with the creation of a [live service](https://api-development.zongo.app/health/ready) and private admin area accessible while connected to Tailscale.
+
+- **Learning & Growth**
+	1. Earliest noteworthy learning was done on Friday afternoon as I finalized the Football Video Archive project of the week and had to run a `mv -vn` command using "{}" to create a set of files-to-be-moved but didn't understand [what the 'v' and 'n' do](https://www.google.com/search?q=man+mv+linux).
+	2. Later on in the evening, I investigated the implementation of Futtech's load spinner [animation using key frame and transform attributes in CSS](https://www.google.com/search?q=key+frame+transform+rotate+css+animations).
+	3. This brought about the need to invest at least 30 minutes on YouTube looking into [CSS animations](https://www.youtube.com/results?search_query=key+frame+transform+rotate+css+animations).
+	4. I tinkered around with the ideas acquired from both the load spinner implementation and YouTube tutorials inside [the w3schools CSS tester](https://www.google.com/search?q=w3schools+css+tester), formally known as [CSS Online Editor (Compiler)](https://www.w3schools.com/css/tryit.asp?filename=trycss_editor).
+	5. [This blog](https://torrentfreak.com/1shows-and-streamex-shut-down-as-ace-seeks-their-operators-identities/) informed me of the politics behind streaming sites, with [The MPA](https://www.google.com/search?q=the+mpa) being an important actor as far as seeking the identities of operators of those sites are concerned.
+
+- **Job hunting**
+	- Submitted 0 proposals, with a 0% 'viewed by client' rate, got interviewed by none, hired by none, for jobs related to football, sport and game footage analysis/editing.
+
+### 🏆 <b>3 Wins and/or Achievements</b>
+1. Successfully handling the demands of Football Archival work, Matchday Damage's edits and Futtech refactor. Couldn't afford to be idle.
+2. Being bolder on the pitch and finding it easy to cut to my right, when facing the right back.
+3. 2.4M request granted from QLF. Gotta be ahead of the curve and trade my time to cover more of the future.
+
+### 🔭 <b>3 Fails & Lessons Learned</b>
+1. **Failure:** Zongo.<br />
+**Lesson:** Still on that: "I am prioritizing Futtech. I acquired new knowledge in the usage of ai coding agents but dedicated hours towards polishing Futtech, rather than getting started with Zongo. Yeah, gotta proceed with: 'We got the ChatGPT plus subscription, gotta dedicate 2 hours daily to code generation and whiteboard defense preparation'".
+2. **Failure:** 50-50s.<br />
+**Lesson:** Still on that: "I lack a certain level of refined agression when it comes to 50-50s (I don't fully commit), I saw myself take a bad touch, poorly carry the ball, get bounced off the ball many a times. Let's hit the weight room, get stronger, faster and condition ourselves to dominate the 50 situations".
+3. **Failure:** Avoidance.<br />
+**Lesson:** "Lowering one's gaze or Avoidance?" I've had moments where I couldn't tell these apart. I question my approach to the social from a "Minimum amount of interaction, maximum impact" lense. Doing less or avoiding to "do", to "be", maybe even to "feel"?.
+
+### 🌟 <b>Highlights of the Week</b>
+- <b>Memorable moment / breakthrough / proud event</b>: Attempting the dead ball sombrero, yet again, as well as taking on 1, 2, 3, 4 people as I made a solo run towards goal, during our final Wagenge game of the year 2026.
+- <b>Quote, inspiration, or personal reflection</b>: "Express yourself." — Coach Kirubi, 2026. Wagenge provided me with the platform to get better at 11-a-side football. I seek to be around for at least 2 years, InshaAllah, I will get to grow ever so closer to being "a great footballer and an amazing software engineer".
+
+---
+
+## 📅 <b>Coming Up Next Week, InshaAllah</b> - December 7th to 13th 2026
+- [ ] Be done eating by 7PM.
+- [ ] Stay out of bed come [7:05AM](https://www.youtube.com/watch?v=T4H7EC9j6mg).
+- [ ] Ensure 30 minutes, [every day](https://www.youtube.com/shorts/mQcTJdyTFtA) going through the [Hip Mobility Routine for Athletes](https://www.youtube.com/watch?v=x-uNaley_O8).
+- [ ] Complete uploads to [Matchday Damage](https://www.youtube.com/@MatchdayDamage) not more than 24 hours after each game's fulltime.
+- [ ] Average 1 hour a day of German language practice.
+
+---
+
+## 📈 <b>Meta</b>
+| Metric | This Week |
+| ------ | --------- |
+| GitHub Commits | 13 |
+| Job Applications | 0 |
+| Sleep Avg (hrs) | 7 |
+| Total Coding Time (hrs) | 2 |
+| Training Sessions (Football) | 1 |
+
+---
+
+> _“The price you will pay for not winning is infinitely greater than the price you will ever pay to win.” — Tim Grover, "The Price of Winning."_
+
+<!-- Let's update the log every Sunday. Let's Go! -->
+
+---
+
 ## Week 80 — Sunday, 6th December 2026
 
 ### 🌱 **What Was Worked On**
@@ -82,6 +147,74 @@ Updated: {{ 07-Dec-26 }}
 ---
 
 > _“The price you will pay for not winning is infinitely greater than the price you will ever pay to win.” — Tim Grover, "The Price of Winning."_
+
+<!-- Let's update the log every Sunday. Let's Go! -->
+
+---
+
+## Week 79 — Sunday, 29th November 2026
+
+### 🌱 **What Was Worked On**
+
+- **Projects**
+	1. **Football Video Archive Researcher & Clip Scout**: Used my web scraping knowledge/skill, and new learn usage of yt-dlp, ffmpeg and ffprobe to source a constrained set of football clips dating all the way back to the 1950s covering Brazil's Football King Pelé.
+	2. **[Futtech-Django](https://www.futtech.kalkyokya.tech/showcase)**: After a disappointing repository audit and refactor by Codex Cloud, a rollback to Futtech's last stable version, and exposure to industry-involved Software Engineer, I gave the coding agent experience a try by duplicating the codebase, adding a 'Ndoto origin story' section to the landig page, reordering the landing page's section, recursively renaming 'Futtech XI' to 'Ndoto', fixing mobile layout breakdowns, refactoring Ndoto's frontend page and backend implementation.
+	3. **[Matchday Damage](https://www.youtube.com/@MatchdayDamage)**: (Social media extension of Futtech) kept expanding its video library with humorous edits covering some of the weekend's EPL's big 6 games and Barcelona's UCL fixture, generating 4 videos between Monday and Saturday.
+	4. **[Professional Portfolio Website](https://www.kalkyokya.tech)**: Updated Matchday Damage's section with the addition of a 'video count' metric and the latest values for the section's metrics.
+
+- **Learning & Growth**
+	1. Started the week with an investigation of [regression tests](https://www.google.com/search?q=regression+test+programming), a concept I only understand today, given that my search on that particular day was centered around the implementation of such test, rather than an overview of the concept itself.
+	2. Tuesday afternoon saw me attend a online meeting with Zongo's Lead Executive during which I was led to download, install, run and utilize [Tailscale for Windows](https://tailscale.com/download/windows), in order to access server resources required for completion of the project.
+	3. It was also displayed to me how usage of [Coolify](https://www.google.com/search?q=coolify+overview) streamlines deployment of code changes, handle Docker image updation and provides a colorful GUI that beautifies the programming experience.
+	4. Wednesday Nov. 25th, early morning marks the day I first tried using a coding agent. I made a point to approve every single 'run command xyz' request made by the agent and ensure I still stay on top of things. With the need to learn about the ['ripgrep' command](https://www.google.com/search?q=ripgrep) getting elicited from my read of the set of first few commands I was prompted to approve.
+	5. This was quickly succeeded by a loookup of ['sed' used to print specific file lines](https://www.google.com/search?q=sed+read+specific+line+from+file) as that use case was present in a noticeable number of the agent's approval requests.
+	6. Wednesday afternoon, had me look into ['yt-dlp'](https://www.google.com/search?q=yt-dlp), the software package, introduced to me by the latest upwork client I am working with, used to extract specific sections of publicly available MP4 files.
+	7. Thursday very early morning had me look into the meaning of [Vintage SD footage](https://www.google.com/search?q=vintage+sd+footage).
+	8. This was followed by clarification of a concern I had regarding [addition of the line break using the 'echo' command](https://www.google.com/search?q=new+line+in+echo+command).
+
+- **Job hunting**
+	- Received 2 invitations, submitted 1 proposal, with a 100% 'viewed by client' rate, got interviewed by one, hired by one, for jobs related to football, sport and game footage analysis/editing.
+
+### 🏆 <b>3 Wins and/or Achievements</b>
+1. Finishing November on a run of goal contributions across every weekend I showed up.
+2. Getting my first football-related job heavily reliant on Software Engineering knowledge.
+3. Showing up, before everyone else, for a congolese football team, 'taking my soul' by run laps on laps until the team showed up, being handed the #10, and scoring a right flank, outside the box, half-volley, top left bin goal.
+
+### 🔭 <b>3 Fails & Lessons Learned</b>
+1. **Failure:** Game involvement.<br />
+**Lesson:** A second week of growth in this domain, Sunday's game with Wagenge seeing me reaching my highest level of game involvement. Was a bit better this weekend, but still... Gotta work on: 'Uko na tabiya ya kuwatch game.' was said to me by Wagenge's coach. Imma need to keep on repeating to myself one of 'On toes' and/or 'Active, active', all that zoning out ends up getting me caught off guard.
+2. **Failure:** Zongo.<br />
+**Lesson:** I am prioritizing Futtech. I acquired new knowledge in the usage of ai coding agents but dedicated hours towards polishing Futtech, rather than getting started with Zongo. Yeah, gotta proceed with: 'We got the ChatGPT plus subscription, gotta dedicate 2 hours daily to code generation and whiteboard defense preparation'.
+3. **Failure:** 50-50s.<br />
+**Lesson:** I lack a certain level of refiend agression when it comes to 50-50s, I saw myself take a bad touch, poorly carry the ball, get bounced off the ball many a times. Let's hit the weight room, get stronger, faster and condition ourselves to dominate the 50 situations.
+
+### 🌟 <b>Highlights of the Week</b>
+- <b>Memorable moment / breakthrough / proud event</b>: My cardio is decent. Yes, tt can use some work, but in comparison to other people, I have it in my tank to go 90+ minutes of football. Playing both on saturday and sunday and noticing gentlemen gasping for air or having jiggly bellies should have me saying 'AlhamduliAllah'.
+- <b>Quote, inspiration, or personal reflection</b>: "Learning code is like learning assembly, it's a thing of the past." — Jokingly said by a Mercedes owning tech bro from Wagenge. Watching Zongo's Lead Executive go about the business of prompting an AI coding agent with words, templates, skills and modes, generating code, polishing product features, deploying changes. Inspirational. The speed at which he moved from idea to execution is one I never was exposed to. I have to watch myself over the next 4-5 weeks, and see what effect that has on my approach to learning about Software Engineering.
+
+---
+
+## 📅 <b>Coming Up Next Week, InshaAllah</b> - November 30th to December 6th 2026
+- [ ] Be done eating by 7PM.
+- [ ] Stay out of bed come [7:05AM](https://www.youtube.com/watch?v=T4H7EC9j6mg).
+- [ ] Ensure 30 minutes, [every day](https://www.youtube.com/shorts/mQcTJdyTFtA) going through the [Hip Mobility Routine for Athletes](https://www.youtube.com/watch?v=x-uNaley_O8).
+- [ ] Complete uploads to [Matchday Damage](https://www.youtube.com/@MatchdayDamage) not more than 24 hours after each game's fulltime.
+- [ ] Average 1 hour a day of German language practice.
+
+---
+
+## 📈 <b>Meta</b>
+| Metric | This Week |
+| ------ | --------- |
+| GitHub Commits | 75 |
+| Job Applications |3 |
+| Sleep Avg (hrs) | 7 |
+| Total Coding Time (hrs) | 8 |
+| Training Sessions (Football) | 2 |
+
+---
+
+> _“There's people that win at winning... You cannot come back the same. You have to come back different. You have to come back better... Winning wants you to be different.” — Tim Grover, "The Price of Winning."_
 
 <!-- Let's update the log every Sunday. Let's Go! -->
 
