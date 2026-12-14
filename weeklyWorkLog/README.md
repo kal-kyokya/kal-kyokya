@@ -49,9 +49,9 @@ Updated: {{ 07-Dec-26 }}
 
 ### 🔭 <b>3 Fails & Lessons Learned</b>
 1. **Failure:** Zongo.<br />
-**Lesson:** Still on that: "I am prioritizing Futtech. I acquired new knowledge in the usage of ai coding agents but dedicated hours towards polishing Futtech, rather than getting started with Zongo. Yeah, gotta proceed with: 'We got the ChatGPT plus subscription, gotta dedicate 2 hours daily to code generation and whiteboard defense preparation'".
-2. **Failure:** 50-50s.<br />
-**Lesson:** Still on that: "I lack a certain level of refined agression when it comes to 50-50s (I don't fully commit), I saw myself take a bad touch, poorly carry the ball, get bounced off the ball many a times. Let's hit the weight room, get stronger, faster and condition ourselves to dominate the 50 situations".
+**Lesson:** Let's near completion of its deployment comes the end of week 82.
+2. **Failure:** 'Muratina'.<br />
+**Lesson:** Local brewage, associated with Kikuyus, had me half a cup, immediately felt tipsy. Had not had a single drop of alcohol since 2023. Can't help but wonder where I stand with regards to alcohol consumption. I told myself that for the EOYP and its alone I allowed myself to indulge. The context made sense. Do we agree on having half a glass during 'end year' gatherings we ever get invited to? My defaut mode is "No". Let that be known.
 3. **Failure:** Avoidance.<br />
 **Lesson:** "Lowering one's gaze or Avoidance?" I've had moments where I couldn't tell these apart. I question my approach to the social from a "Minimum amount of interaction, maximum impact" lense. Doing less or avoiding to "do", to "be", maybe even to "feel"?.
 
