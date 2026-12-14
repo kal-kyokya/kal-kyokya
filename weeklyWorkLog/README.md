@@ -73,7 +73,7 @@ Updated: {{ 07-Dec-26 }}
 ## 📈 <b>Meta</b>
 | Metric | This Week |
 | ------ | --------- |
-| GitHub Commits | 13 |
+| GitHub Commits | 10 |
 | Job Applications | 0 |
 | Sleep Avg (hrs) | 7 |
 | Total Coding Time (hrs) | 2 |
