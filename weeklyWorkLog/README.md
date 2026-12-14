@@ -34,11 +34,10 @@ Updated: {{ 07-Dec-26 }}
 	4. **Zongo**: Began deployment of the project with the creation of a [live service](https://api-development.zongo.app/health/ready) and private admin area accessible while connected to Tailscale.
 
 - **Learning & Growth**
-	1. Earliest noteworthy learning was done on Friday afternoon as I finalized the Football Video Archive project of the week and had to run a `mv -vn` command using "{}" to create a set of files-to-be-moved but didn't understand [what the 'v' and 'n' do](https://www.google.com/search?q=man+mv+linux).
-	2. Later on in the evening, I investigated the implementation of Futtech's load spinner [animation using key frame and transform attributes in CSS](https://www.google.com/search?q=key+frame+transform+rotate+css+animations).
-	3. This brought about the need to invest at least 30 minutes on YouTube looking into [CSS animations](https://www.youtube.com/results?search_query=key+frame+transform+rotate+css+animations).
-	4. I tinkered around with the ideas acquired from both the load spinner implementation and YouTube tutorials inside [the w3schools CSS tester](https://www.google.com/search?q=w3schools+css+tester), formally known as [CSS Online Editor (Compiler)](https://www.w3schools.com/css/tryit.asp?filename=trycss_editor).
-	5. [This blog](https://torrentfreak.com/1shows-and-streamex-shut-down-as-ace-seeks-their-operators-identities/) informed me of the politics behind streaming sites, with [The MPA](https://www.google.com/search?q=the+mpa) being an important actor as far as seeking the identities of operators of those sites are concerned.
+	1. Started, Monday afternoon, with a look up of [S-curves](https://www.google.com/search?q=s+curve), with regards to Futtech's growth and projection in the future.
+	2. Later in the evening, with Zongo's deployment efforts in place, I noticed a difference in Git Bash's display when I SSH on my VPS and Zongo's server. Which led to my investigation of [the '--color=auto' flag](https://www.google.com/search?q=--color%3Dauto+flag) and [understand how 'SSH does not execute a remote command. A useful way used for forwarding ports'](https://www.google.com/search?q=ssh+Do+not+execute+a+remote+command.+This+is+useful+for+just+forwarding+ports).
+	3. Tuesday late evening saw me inspect ['yt-dlp -F'](https://www.google.com/search?q=yt-dlp+-F) followed by ['yt-dlp man'](https://www.google.com/search?q=yt-dlp+man), as I sought to understand what exactly the '-F' flags instruct the CL tool to do.
+	4. Fast forward thursday, as I schedule upload of the video recap of Wagenge's segment of the year, [Smart HDR in CapCut](https://www.google.com/search?q=smart+hdr+capcut) revealed itself to be a must-know concept helping me decide whether to export files in 1080p or 4K.
 
 - **Job hunting**
 	- Submitted 0 proposals, with a 0% 'viewed by client' rate, got interviewed by none, hired by none, for jobs related to football, sport and game footage analysis/editing.
