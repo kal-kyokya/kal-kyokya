@@ -56,8 +56,8 @@ Updated: {{ 07-Dec-26 }}
 **Lesson:** "Lowering one's gaze or Avoidance?" I've had moments where I couldn't tell these apart. I question my approach to the social from a "Minimum amount of interaction, maximum impact" lense. Doing less or avoiding to "do", to "be", maybe even to "feel"?.
 
 ### 🌟 <b>Highlights of the Week</b>
-- <b>Memorable moment / breakthrough / proud event</b>: Attempting the dead ball sombrero, yet again, as well as taking on 1, 2, 3, 4 people as I made a solo run towards goal, during our final Wagenge game of the year 2026.
-- <b>Quote, inspiration, or personal reflection</b>: "Express yourself." — Coach Kirubi, 2026. Wagenge provided me with the platform to get better at 11-a-side football. I seek to be around for at least 2 years, InshaAllah, I will get to grow ever so closer to being "a great footballer and an amazing software engineer".
+- <b>Memorable moment / breakthrough / proud event</b>: Receive the video of my take on during Wagenge's final game of the year and realizing that the number of people I dribbled past was not 4, ...or 5, ...but 6. I have with me proof that I once played football and was a decent player.
+- <b>Quote, inspiration, or personal reflection</b>: "Inspire others" — Kobe Bryant. Seeing a friend of mine in Germany sharing a video of himself hitting the weight room, while it's too cold outside to play football, is one thing I need to consider as success.
 
 ---
 
