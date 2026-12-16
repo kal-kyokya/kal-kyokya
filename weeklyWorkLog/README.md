@@ -28,7 +28,7 @@ Updated: {{ 07-Dec-26 }}
 ### 🌱 **What Was Worked On**
 
 - **Projects**
-	1. **Football Video Archive Researcher & Clip Scout**: Began a new contract extension reliant on my web scraping knowledge/skill, and new learn usage of yt-dlp, ffmpeg & ffprobe to source a constrained set of football clips covering Lamine Yamal's journey with Barcelona and Spain from late 2023 to december 2026.
+	1. **Football Video Archive Researcher & Clip Scout**: (Working for/with an Italian Football Documentary Production Studio) Began a new contract extension reliant on my web scraping knowledge/skill, and new learn usage of yt-dlp, ffmpeg & ffprobe to source a constrained set of football clips covering Lamine Yamal's journey with Barcelona and Spain from late 2023 to december 2026.
 	2. **[Futtech-Django](https://www.futtech.kalkyokya.tech/showcase)**: Compiled the Wagenge adventure into an 'under 60 seconds' video capturing Fimbu celebrations, a 6-man take on during 'Game ya Nyama', and moments collected during the Kakamega 3 day trip, as well as sunday's outing with the team.
 	3. **[Matchday Damage](https://www.youtube.com/@MatchdayDamage)** — Social media extension of Futtech: kept expanding its video library with humorous edits covering the weekday and weekend's EPL's big 6 games and Barcelona's UCL and LaLiga fixture, generating 6 videos between Monday and Sunday.
 	4. **Zongo**: Began deployment of the project with the creation of a [live service](https://api-development.zongo.app/health/ready) and private admin area accessible while connected to Tailscale.
@@ -64,6 +64,8 @@ Updated: {{ 07-Dec-26 }}
 
 ## 📅 <b>Coming Up Next Week, InshaAllah</b> - December 14th to 20th 2026
 - [ ] Be done eating by 7PM.
+- [ ] Complete demonstrative deployment of Zongo.
+- [ ] Complete each football archival project within 48 hours.
 - [ ] Stay out of bed come [9:05AM](https://www.youtube.com/watch?v=T4H7EC9j6mg).
 - [ ] Ensure 30 minutes, [every day](https://www.youtube.com/shorts/mQcTJdyTFtA) going through the [Hip Mobility Routine for Athletes](https://www.youtube.com/watch?v=x-uNaley_O8).
 - [ ] Complete uploads to [Matchday Damage](https://www.youtube.com/@MatchdayDamage) not more than 24 hours after each game's fulltime.
