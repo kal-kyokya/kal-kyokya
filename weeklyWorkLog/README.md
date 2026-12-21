@@ -43,9 +43,9 @@ Updated: {{ 07-Dec-26 }}
 	- Used my ChatGPT Pro plan to begin sending 3 job applications per day, based on everything the model "knows" about me. With the week ending with 7 job applications. 
 
 ### 🏆 <b>3 Wins and/or Achievements</b>
-1. Soft launching Futtech via its inclusion in the caption as well as inside the video recap of the Wagenge segment of the year.
-2. Closing the 2026 Wagenge chapter with a EOYP attendance and one last bit of socializing before Dem's Offseason.
-3. Covering a month's worth of rent and wifi.
+1. Begin the "daily job application streak" whose number I plan on doubling from 3 to 6, moving forward.
+2. Experimenting with my classic "home session" and wilding with a 13kg gas cylinder to go through Isometric movements.
+3. Getting inspiration for a daily Matchday Damage series covering Lamine Yamal's G/A. "Filler episode" like post for days with no game coverage.
 
 ### 🔭 <b>3 Fails & Lessons Learned</b>
 1. **Failure:** Zongo.<br />
