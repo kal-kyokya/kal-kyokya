@@ -56,8 +56,8 @@ Updated: {{ 07-Dec-26 }}
 **Lesson:** Still on that: "Lowering one's gaze", diverting my eyes, or straight up Avoidance? I've had moments where I couldn't tell these apart. I question my approach to the social from a "Minimum amount of interaction, maximum impact" lense. Doing less,... or avoiding to "do", to "be", maybe even to "feel"?.
 
 ### 🌟 <b>Highlights of the Week</b>
-- <b>Memorable moment / breakthrough / proud event</b>: Receive the video of my take on during Wagenge's final game of the year and realizing that the number of people I dribbled past was not 4, ...or 5, ...but 6. I have with me proof that I once played football and was a decent player.
-- <b>Quote, inspiration, or personal reflection</b>: "Inspire others" — Kobe Bryant. Seeing a friend of mine in Germany sharing a video of himself hitting the weight room, while it's too cold outside to play football, is one thing I need to consider as success.
+- <b>Memorable moment / breakthrough / proud event</b>: A breakthrough it is, realization that I still need to do better, with regards to 2.4M. But at the same time, I have come a long way. Have accumulate a significant amount of proof-of-work. Am currently earning, working, creating, exploring, experimenting, practicing, learning, consolidating my identity, values, principles. DLHI. The ideal, how far am I from him?
+- <b>Quote, inspiration, or personal reflection</b>: "This is easy" — Jean-Paul De Marie KYOKYA Kalulu. That's not just the mindset. It is turning out to be a description of my life experience. I know what I gotta do, I'm figuring out what more needs to be done, and I'm just out there 'chopping trees', 'doing so much work it will be impossible for me to not succeed', 'putting in the hours', 'building routines and executing them', 'erecting systems that fight decay, entropy'. I'm out there.
 
 ---
 
