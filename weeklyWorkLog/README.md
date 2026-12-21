@@ -39,7 +39,8 @@ Updated: {{ 07-Dec-26 }}
 	3. Saturday evening, as I applied for jobs, was marked by the search of [my County, Sub-county and Ward of residence](https://www.google.com/search?q=current+county+and+sub+county+and+ward+of+residence), inputs requested for one of the forms I set on submit a job request through.
 
 - **Job hunting**
-	- Submitted 0 proposals, with a 0% 'viewed by client' rate, got interviewed by none, hired by none, for jobs related to football, sport and game footage analysis/editing.
+	- Submitted 3 proposals, with a 33% 'viewed by client' rate, got interviewed by none, hired by none, for jobs related to football, sport and game footage analysis/editing.
+	- Used my ChatGPT Pro plan to begin sending 3 job applications per day, based on everything the model "knows" about me. With the week ending with 7 job applications 
 
 ### 🏆 <b>3 Wins and/or Achievements</b>
 1. Soft launching Futtech via its inclusion in the caption as well as inside the video recap of the Wagenge segment of the year.
