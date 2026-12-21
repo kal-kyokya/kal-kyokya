@@ -23,6 +23,72 @@ Updated: {{ 07-Dec-26 }}
 
 ---
 
+## Week 82 — Sunday, 20th December 2026
+
+### 🌱 **What Was Worked On**
+
+- **Projects**
+	1. **Football Video Archive Researcher & Clip Scout**: (Working for/with an Italian Football Documentary Production Studio) Began a new contract extension reliant on my web scraping knowledge/skill, and new learn usage of yt-dlp, ffmpeg & ffprobe to source a constrained set of football clips covering Lamine Yamal's journey with Barcelona and Spain from late 2023 to december 2026.
+	2. **[Futtech-Django](https://www.futtech.kalkyokya.tech/showcase)**: Compiled the Wagenge adventure into an 'under 60 seconds' video capturing Fimbu celebrations, a 6-man take on during 'Game ya Nyama', and moments collected during the Kakamega 3 day trip, as well as sunday's outing with the team.
+	3. **[Matchday Damage](https://www.youtube.com/@MatchdayDamage)** — Social media extension of Futtech: kept expanding its video library with humorous edits covering the weekday and weekend's EPL's big 6 games and Barcelona's UCL and LaLiga fixture, generating 6 videos between Monday and Sunday.
+	4. **Zongo**: Began deployment of the project with the creation of a [live service](https://api-development.zongo.app/health/ready) and private admin area accessible while connected to Tailscale.
+
+- **Learning & Growth**
+	1. Started, Monday afternoon, with a look up of [S-curves](https://www.google.com/search?q=s+curve), with regards to Futtech's growth and projection in the future.
+	2. Later in the evening, with Zongo's deployment efforts in place, I noticed a difference in Git Bash's display when I SSH on my VPS and Zongo's server. Which led to my investigation of [the '--color=auto' flag](https://www.google.com/search?q=--color%3Dauto+flag) and [understand how 'SSH does not execute a remote command. A useful way used for forwarding ports'](https://www.google.com/search?q=ssh+Do+not+execute+a+remote+command.+This+is+useful+for+just+forwarding+ports).
+	3. Tuesday had me watch ["Damso Choisir de déplaire"](https://www.youtube.com/watch?v=dWUqmWsghBU&pp=0gcJCeoIAYcqIYzv) and reflect on the influence that Dems has had on me. So much so that I elected to use the instrumental to 'Deux Toiles de Mer' as background music to the recap I edited.
+	3. Tuesday late evening saw me inspect ['yt-dlp -F'](https://www.google.com/search?q=yt-dlp+-F) followed by ['yt-dlp man'](https://www.google.com/search?q=yt-dlp+man), as I sought to understand what exactly the '-F' flags instruct the CL tool to do.
+	4. Fast forward thursday, as I schedule upload of the video recap of Wagenge's segment of the year, [Smart HDR in CapCut](https://www.google.com/search?q=smart+hdr+capcut) revealed itself to be a must-know concept helping me decide whether to export files in 1080p or 4K.
+
+- **Job hunting**
+	- Submitted 0 proposals, with a 0% 'viewed by client' rate, got interviewed by none, hired by none, for jobs related to football, sport and game footage analysis/editing.
+
+### 🏆 <b>3 Wins and/or Achievements</b>
+1. Soft launching Futtech via its inclusion in the caption as well as inside the video recap of the Wagenge segment of the year.
+2. Closing the 2026 Wagenge chapter with a EOYP attendance and one last bit of socializing before Dem's Offseason.
+3. Covering a month's worth of rent and wifi.
+
+### 🔭 <b>3 Fails & Lessons Learned</b>
+1. **Failure:** Zongo.<br />
+**Lesson:** Let's near completion of its deployment comes the end of week 82.
+2. **Failure:** 'Muratina'.<br />
+**Lesson:** Local brewage, associated with Kikuyus, had me half a cup, immediately felt tipsy. Had not had a single drop of alcohol since 2023. Can't help but wonder where I stand with regards to alcohol consumption. I told myself that for the EOYP and its alone I allowed myself to indulge. The context made sense. Do we agree on having half a glass during 'end year' gatherings we ever get invited to? My defaut mode is "No". Let that be known.
+3. **Failure:** Avoidance.<br />
+**Lesson:** "Lowering one's gaze or Avoidance?" I've had moments where I couldn't tell these apart. I question my approach to the social from a "Minimum amount of interaction, maximum impact" lense. Doing less or avoiding to "do", to "be", maybe even to "feel"?.
+
+### 🌟 <b>Highlights of the Week</b>
+- <b>Memorable moment / breakthrough / proud event</b>: Receive the video of my take on during Wagenge's final game of the year and realizing that the number of people I dribbled past was not 4, ...or 5, ...but 6. I have with me proof that I once played football and was a decent player.
+- <b>Quote, inspiration, or personal reflection</b>: "Inspire others" — Kobe Bryant. Seeing a friend of mine in Germany sharing a video of himself hitting the weight room, while it's too cold outside to play football, is one thing I need to consider as success.
+
+---
+
+## 📅 <b>Coming Up Next Week, InshaAllah</b> - December 14th to 20th 2026
+- [ ] Be done eating by 7PM.
+- [ ] Complete demonstrative deployment of Zongo.
+- [ ] Complete each football archival project within 48 hours.
+- [ ] Stay out of bed come [9:05AM](https://www.youtube.com/watch?v=T4H7EC9j6mg).
+- [ ] Ensure 30 minutes, [every day](https://www.youtube.com/shorts/mQcTJdyTFtA) going through the [Hip Mobility Routine for Athletes](https://www.youtube.com/watch?v=x-uNaley_O8).
+- [ ] Complete uploads to [Matchday Damage](https://www.youtube.com/@MatchdayDamage) not more than 24 hours after each game's fulltime.
+
+---
+
+## 📈 <b>Meta</b>
+| Metric | This Week |
+| ------ | --------- |
+| GitHub Commits | 10 |
+| Job Applications | 0 |
+| Sleep Avg (hrs) | 7 |
+| Total Coding Time (hrs) | 2 |
+| Training Sessions (Football) | 1 |
+
+---
+
+> _“You can use your sense of meaning to calibrate your progress through life... Aim at the highest possible good that you can conceive... You (will) hit a state that's as close to paradisal as you're gonna hit right away... It's better to be engaged in the solution of a complex problem, than not to be engaged at all.” — Jordan B. Peterson, "2017 Maps of Meaning 12: Final lecture."_
+
+<!-- Let's update the log every Sunday. Let's Go! -->
+
+---
+
 ## Week 81 — Sunday, 13th December 2026
 
 ### 🌱 **What Was Worked On**
