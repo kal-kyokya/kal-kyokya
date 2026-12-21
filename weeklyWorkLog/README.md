@@ -28,10 +28,9 @@ Updated: {{ 07-Dec-26 }}
 ### 🌱 **What Was Worked On**
 
 - **Projects**
-	1. **Football Video Archive Researcher & Clip Scout**: (Working for/with an Italian Football Documentary Production Studio) Began a new contract extension reliant on my web scraping knowledge/skill, and new learn usage of yt-dlp, ffmpeg & ffprobe to source a constrained set of football clips covering Lamine Yamal's journey with Barcelona and Spain from late 2023 to december 2026.
-	2. **[Futtech-Django](https://www.futtech.kalkyokya.tech/showcase)**: Compiled the Wagenge adventure into an 'under 60 seconds' video capturing Fimbu celebrations, a 6-man take on during 'Game ya Nyama', and moments collected during the Kakamega 3 day trip, as well as sunday's outing with the team.
-	3. **[Matchday Damage](https://www.youtube.com/@MatchdayDamage)** — Social media extension of Futtech: kept expanding its video library with humorous edits covering the weekday and weekend's EPL's big 6 games and Barcelona's UCL and LaLiga fixture, generating 6 videos between Monday and Sunday.
-	4. **Zongo**: Began deployment of the project with the creation of a [live service](https://api-development.zongo.app/health/ready) and private admin area accessible while connected to Tailscale.
+	1. **Football Video Archive Researcher & Clip Scout**: (Working for/with an Italian Football Documentary Production Studio) Began a new contract extension reliant on my web scraping knowledge/skill, and new learn usage of yt-dlp, ffmpeg & ffprobe to source a constrained set of football clips covering Marcelo Viera's journey with Real Madrid, Brazil and Fluminense from 2009 to 2023.
+	2. **[Matchday Damage](https://www.youtube.com/@MatchdayDamage)** — Social media extension of Futtech: kept expanding its video library with humorous edits covering the weekday and weekend's EPL's big 6 games and Barcelona's Copa del Rey and LaLiga fixture, generating 9 videos between Monday and Sunday.
+	3. **Zongo**: Continued deployment efforts of the project with the population of the environment variables powering and securing the production version of Zongo.
 
 - **Learning & Growth**
 	1. Started, Monday afternoon, with a look up of [S-curves](https://www.google.com/search?q=s+curve), with regards to Futtech's growth and projection in the future.
