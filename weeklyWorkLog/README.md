@@ -33,11 +33,10 @@ Updated: {{ 07-Dec-26 }}
 	3. **Zongo**: Continued deployment efforts of the project with the population of the environment variables powering and securing the production version of Zongo.
 
 - **Learning & Growth**
-	1. Started, Monday afternoon, with a look up of [S-curves](https://www.google.com/search?q=s+curve), with regards to Futtech's growth and projection in the future.
-	2. Later in the evening, with Zongo's deployment efforts in place, I noticed a difference in Git Bash's display when I SSH on my VPS and Zongo's server. Which led to my investigation of [the '--color=auto' flag](https://www.google.com/search?q=--color%3Dauto+flag) and [understand how 'SSH does not execute a remote command. A useful way used for forwarding ports'](https://www.google.com/search?q=ssh+Do+not+execute+a+remote+command.+This+is+useful+for+just+forwarding+ports).
-	3. Tuesday had me watch ["Damso Choisir de déplaire"](https://www.youtube.com/watch?v=dWUqmWsghBU&pp=0gcJCeoIAYcqIYzv) and reflect on the influence that Dems has had on me. So much so that I elected to use the instrumental to 'Deux Toiles de Mer' as background music to the recap I edited.
-	3. Tuesday late evening saw me inspect ['yt-dlp -F'](https://www.google.com/search?q=yt-dlp+-F) followed by ['yt-dlp man'](https://www.google.com/search?q=yt-dlp+man), as I sought to understand what exactly the '-F' flags instruct the CL tool to do.
-	4. Fast forward thursday, as I schedule upload of the video recap of Wagenge's segment of the year, [Smart HDR in CapCut](https://www.google.com/search?q=smart+hdr+capcut) revealed itself to be a must-know concept helping me decide whether to export files in 1080p or 4K.
+	1. During a hands-on week, Thursday afternoon saw me look up [the 'openssl rand' command](https://www.google.com/search?q=openssl+rand), as I utilized it to generate sensitive credentials from the CLI.
+	2. Late evening, after noticing a sever delay between yt-dlp's execution and its resolution, I debugged the issue and found myself in need of learning how to [install python on a Windows machine from Git Bash](https://www.google.com/search?q=install+python+on+windows+from+git+bash) which resolve the missing dependency error making the version I was running outdated.
+	3. This was followed by a much-needed investigation of [the difference between video resolutions](https://www.google.com/search?q=difference+between+video+resolutions), introducing me to the idea and visualization of SD (Standard Definition), HD (High Definition), Full HD, 4K and 8K.
+	3. Saturday evening, as I applied for jobs, was marked by the search of [my County, Sub-county and Ward of residence](https://www.google.com/search?q=current+county+and+sub+county+and+ward+of+residence), inputs requested for one of the forms I set on submit a job request through.
 
 - **Job hunting**
 	- Submitted 0 proposals, with a 0% 'viewed by client' rate, got interviewed by none, hired by none, for jobs related to football, sport and game footage analysis/editing.
