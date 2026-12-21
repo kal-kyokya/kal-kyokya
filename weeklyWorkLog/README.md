@@ -29,8 +29,9 @@ Updated: {{ 07-Dec-26 }}
 
 - **Projects**
 	1. **Football Video Archive Researcher & Clip Scout**: (Working for/with an Italian Football Documentary Production Studio) Began a new contract extension reliant on my web scraping knowledge/skill, and new learn usage of yt-dlp, ffmpeg & ffprobe to source a constrained set of football clips covering Marcelo Viera's journey with Real Madrid, Brazil and Fluminense from 2009 to 2023.
-	2. **[Matchday Damage](https://www.youtube.com/@MatchdayDamage)** — Social media extension of Futtech: kept expanding its video library with humorous edits covering the weekday and weekend's EPL's big 6 games and Barcelona's Copa del Rey and LaLiga fixture, generating 9 videos between Monday and Sunday.
-	3. **Zongo**: Continued deployment efforts of the project with the population of the environment variables powering and securing the production version of Zongo.
+	2. **[Futtech-Django](https://www.futtech.kalkyokya.tech/showcase)**: Utilize the newly created Page Loading component for private routes not ready to be rendered.
+	3. **[Matchday Damage](https://www.youtube.com/@MatchdayDamage)** — Social media extension of Futtech: kept expanding its video library with humorous edits covering the weekday and weekend's EPL's big 6 games and Barcelona's Copa del Rey and LaLiga fixture, generating 9 videos between Monday and Sunday.
+	4. **Zongo**: Continued deployment efforts of the project with the population of the environment variables powering and securing the production version of Zongo.
 
 - **Learning & Growth**
 	1. During a hands-on week, Thursday afternoon saw me look up [the 'openssl rand' command](https://www.google.com/search?q=openssl+rand), as I utilized it to generate sensitive credentials from the CLI.
