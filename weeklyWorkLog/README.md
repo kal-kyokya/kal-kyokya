@@ -49,11 +49,11 @@ Updated: {{ 07-Dec-26 }}
 
 ### 🔭 <b>3 Fails & Lessons Learned</b>
 1. **Failure:** Zongo.<br />
-**Lesson:** Let's near completion of its deployment comes the end of week 82.
-2. **Failure:** 'Muratina'.<br />
-**Lesson:** Local brewage, associated with Kikuyus, had me half a cup, immediately felt tipsy. Had not had a single drop of alcohol since 2023. Can't help but wonder where I stand with regards to alcohol consumption. I told myself that for the EOYP and its alone I allowed myself to indulge. The context made sense. Do we agree on having half a glass during 'end year' gatherings we ever get invited to? My defaut mode is "No". Let that be known.
+**Lesson:** We progressed towards its deployment and have informed the projects' Lead Executive of our commitment to work through the festive period in order to have a working product come New year, we need to spending at least an hour a day, Codex does the heavy lifting, I just gotta show up.
+2. **Failure:** Second rate offerings.<br />
+**Lesson:** I haven't been fully reading the client's feedback, mostly passing it to ChatGPT to get the jist of what is being said, and focus on delivering work. That resulted in my oversight of the way load was balanced during the latest project which might have put a dent in our relationship. I've been feeling like the contract is exploitative. I was in search for any chance to ask for a bonus. That made me rush my decision, thinking "I should tell the 'truth' and not allow myself to become resentful".
 3. **Failure:** Avoidance.<br />
-**Lesson:** "Lowering one's gaze or Avoidance?" I've had moments where I couldn't tell these apart. I question my approach to the social from a "Minimum amount of interaction, maximum impact" lense. Doing less or avoiding to "do", to "be", maybe even to "feel"?.
+**Lesson:** Still on that: "Lowering one's gaze", diverting my eyes, or straight up Avoidance? I've had moments where I couldn't tell these apart. I question my approach to the social from a "Minimum amount of interaction, maximum impact" lense. Doing less,... or avoiding to "do", to "be", maybe even to "feel"?.
 
 ### 🌟 <b>Highlights of the Week</b>
 - <b>Memorable moment / breakthrough / proud event</b>: Receive the video of my take on during Wagenge's final game of the year and realizing that the number of people I dribbled past was not 4, ...or 5, ...but 6. I have with me proof that I once played football and was a decent player.
