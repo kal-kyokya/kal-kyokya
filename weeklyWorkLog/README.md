@@ -23,6 +23,73 @@ Updated: {{ 07-Dec-26 }}
 
 ---
 
+## Week 83 — Sunday, 27th December 2026
+
+### 🌱 **What Was Worked On**
+
+- **Projects**
+	1. **Football Video Archive Researcher & Clip Scout**: (Working for/with an Italian Football Documentary Production Studio) Completed my last project, from contract extension reliant on my web scraping knowledge/skill, and new learned usage of yt-dlp, ffmpeg & ffprobe to source a, constrained, set of football clips covering Marcelo Viera's journey with Real Madrid, Brazil and Fluminense from 2009 to 2023.
+	2. **[Futtech-Django](https://www.futtech.kalkyokya.tech/showcase)**: Spotted and noted malfunction, on the public showcase, obstructing load of showcase videos. Added a Ndoto Vision Section to the landing page and began refactor of Futtech XI to Ndoto/Ndoto AI, across both front and back ends.
+	3. **[Matchday Damage](https://www.youtube.com/@MatchdayDamage)** — Social media extension of Futtech: kept expanding its video library with the newly added documentary-style, short-form, goal or assist-focused, single player series, video edits, as well as, the usual, humorous edits covering the weekday and weekend's EPL's big 6 games and Barcelona's Lamine Yamal career, generating 10 videos between Monday and Sunday.
+	4. **Zongo**: Continued deployment efforts of the project with utilisation of [Infisical](https://github.com/infisical/infisical) as "the open-source platform for securing secrets, keys, access, etc..." as well as Coolify redeployment of changes made to the codebase.
+
+- **Learning & Growth**
+	1. During a hands-on week, Thursday afternoon saw me look up [the 'openssl rand' command](https://www.google.com/search?q=openssl+rand), as I utilized it to generate sensitive credentials from the CLI.
+	2. Late evening, after noticing a sever delay between yt-dlp's execution and its resolution, I debugged the issue and found myself in need of learning how to [install python on a Windows machine from Git Bash](https://www.google.com/search?q=install+python+on+windows+from+git+bash) which resolve the missing dependency error making the version I was running outdated.
+	3. This was followed by a much-needed investigation of [the difference between video resolutions](https://www.google.com/search?q=difference+between+video+resolutions), introducing me to the idea and visualization of SD (Standard Definition), HD (High Definition), Full HD, 4K and 8K.
+	3. Saturday evening, as I applied for jobs, was marked by the search of [my County, Sub-county and Ward of residence](https://www.google.com/search?q=current+county+and+sub+county+and+ward+of+residence), inputs requested for one of the forms I set on submit a job request through.
+
+- **Job hunting**
+	- Submitted 3 proposals, with a 33% 'viewed by client' rate, got interviewed by none, hired by none, for jobs related to football, sport and game footage analysis/editing.
+	- Used my ChatGPT Pro plan to begin sending 3 job applications per day, based on everything the model "knows" about me. With the week ending with 7 job applications. 
+
+### 🏆 <b>3 Wins and/or Achievements</b>
+1. Begin the "daily job application streak" whose number I plan on doubling from 3 to 6, moving forward.
+2. Experimenting with my classic "home session" and wilding with a 13kg gas cylinder to go through Isometric movements.
+3. Getting inspiration for a daily Matchday Damage series covering Lamine Yamal's G/A. "Filler episode" like post for days with no game coverage.
+
+### 🔭 <b>3 Fails & Lessons Learned</b>
+1. **Failure:** Zongo.<br />
+**Lesson:** We progressed towards its deployment and have informed the projects' Lead Executive of our commitment to work through the festive period in order to have a working product come New year, we need to spending at least an hour a day, Codex does the heavy lifting, I just gotta show up.
+2. **Failure:** Second rate offerings.<br />
+**Lesson:** I haven't been fully reading the client's feedback, mostly passing it to ChatGPT to get the jist of what is being said, and focus on delivering work. That resulted in my oversight of the way load was balanced during the latest project which might have put a dent in our relationship. I've been feeling like the contract is exploitative. I was in search for any chance to ask for a bonus. That made me rush my decision, thinking "I should tell the 'truth' and not allow myself to become resentful".
+3. **Failure:** Avoidance.<br />
+**Lesson:** Still on that: "Lowering one's gaze", diverting my eyes, or straight up Avoidance? I've had moments where I couldn't tell these apart. I question my approach to the social from a "Minimum amount of interaction, maximum impact" lense. Doing less,... or avoiding to "do", to "be", maybe even to "feel"?.
+
+### 🌟 <b>Highlights of the Week</b>
+- <b>Memorable moment / breakthrough / proud event</b>: A breakthrough it is, realization that I still need to do better, with regards to 2.4M. But at the same time, I have come a long way. Have accumulate a significant amount of proof-of-work. Am currently earning, working, creating, exploring, experimenting, practicing, learning, consolidating my identity, values, principles. DLHI. The ideal, how far am I from him?
+- <b>Quote, inspiration, or personal reflection</b>: "This is easy" — Jean-Paul De Marie KYOKYA Kalulu. That's not just the mindset. It is turning out to be a description of my life experience. I know what I gotta do, I'm figuring out what more needs to be done, and I'm just out there 'chopping trees', 'doing so much work it will be impossible for me to not succeed', 'putting in the hours', 'building routines and executing them', 'erecting systems that fight decay, entropy'. I'm out there.
+
+---
+
+## 📅 <b>Coming Up Next Week, InshaAllah</b> - December 21st to 27th 2026
+- [ ] Be done eating by 7PM.
+- [ ] Send 6 job applications per day.
+- [ ] Work for an hour on the deployment of Zongo.
+- [ ] Complete each football archival project within 72 hours.
+- [ ] Stay out of bed come [9:05AM](https://www.youtube.com/watch?v=T4H7EC9j6mg).
+- [ ] Ensure 30 minutes, [every day](https://www.youtube.com/shorts/mQcTJdyTFtA) going through the [Hip Mobility Routine for Athletes](https://www.youtube.com/watch?v=x-uNaley_O8).
+- [ ] Have one upload per day and complete uploads to [Matchday Damage](https://www.youtube.com/@MatchdayDamage) not more than 24 hours after each game's fulltime.
+
+---
+
+## 📈 <b>Meta</b>
+| Metric | This Week |
+| ------ | --------- |
+| GitHub Commits | 16 |
+| Job Applications | 10 |
+| Sleep Avg (hrs) | 7 |
+| Total Coding Time (hrs) | 2 |
+| Training Sessions (Football) | 1 |
+
+---
+
+> _“You can use your sense of meaning to calibrate your progress through life... Aim at the highest possible good that you can conceive... You (will) hit a state that's as close to paradisal as you're gonna hit right away... It's better to be engaged in the solution of a complex problem, than not to be engaged at all.” — Jordan B. Peterson, "2017 Maps of Meaning 12: Final lecture."_
+
+<!-- Let's update the log every Sunday. Let's Go! -->
+
+---
+
 ## Week 82 — Sunday, 20th December 2026
 
 ### 🌱 **What Was Worked On**
