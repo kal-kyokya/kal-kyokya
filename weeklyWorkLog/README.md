@@ -66,11 +66,10 @@ Updated: {{ 07-Dec-26 }}
 
 ---
 
-## 📅 <b>Coming Up Next Week, InshaAllah</b> - December 21st to 27th 2026
+## 📅 <b>Coming Up Next Week, InshaAllah</b> - December 28th 2026 to January 3rd 2027
 - [ ] Be done eating by 7PM.
 - [ ] Send 6 job applications per day.
 - [ ] Work for an hour on the deployment of Zongo.
-- [ ] Complete each football archival project within 72 hours.
 - [ ] Stay out of bed come [9:05AM](https://www.youtube.com/watch?v=T4H7EC9j6mg).
 - [ ] Ensure 30 minutes, [every day](https://www.youtube.com/shorts/mQcTJdyTFtA) going through the [Hip Mobility Routine for Athletes](https://www.youtube.com/watch?v=x-uNaley_O8).
 - [ ] Have one upload per day and complete uploads to [Matchday Damage](https://www.youtube.com/@MatchdayDamage) not more than 24 hours after each game's fulltime.
