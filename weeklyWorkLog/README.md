@@ -48,9 +48,9 @@ Updated: {{ 07-Dec-26 }}
 	- Used my ChatGPT Pro plan to begin sending 6 job applications per day, based on everything the model "knows" about me. With the week ending with ~22 job applications.
 
 ### 🏆 <b>3 Wins and/or Achievements</b>
-1. Begin the "daily job application streak" whose number I plan on doubling from 3 to 6, moving forward.
-2. Experimenting with my classic "home session" and wilding with a 13kg gas cylinder to go through Isometric movements.
-3. Getting inspiration for a daily Matchday Damage series covering Lamine Yamal's G/A. "Filler episode" like post for days with no game coverage.
+1. Acting on the Matchday Damage inspiration for a daily series covering Lamine Yamal's G/A. Uploading 2 filler-episode-like posts on days with no game coverage.
+2. Hitting the gym on December 25th, getting to speak in Lingala with a fellow Congolese and strenghening my lower posterior chain muscles (Calves, hamstrings).
+3. Getting a 2.4M lead, as a result of recording myself in an under-3-minutes video and "showing my personality".
 
 ### 🔭 <b>3 Fails & Lessons Learned</b>
 1. **Failure:** Zongo.<br />
