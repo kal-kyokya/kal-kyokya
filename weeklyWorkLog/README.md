@@ -61,8 +61,8 @@ Updated: {{ 07-Dec-26 }}
 **Lesson:** Still ain't fully owning up to my life story. Seeking to patch everything up, before I can freely, openly, in a carefree manner. Live well, distance your present from past failures. See what happens.
 
 ### 🌟 <b>Highlights of the Week</b>
-- <b>Memorable moment / breakthrough / proud event</b>: A breakthrough it is, realization that I still need to do better, with regards to 2.4M. But at the same time, I have come a long way. Have accumulate a significant amount of proof-of-work. Am currently earning, working, creating, exploring, experimenting, practicing, learning, consolidating my identity, values, principles. DLHI. The ideal, how far am I from him?
-- <b>Quote, inspiration, or personal reflection</b>: "This is easy" — Jean-Paul De Marie KYOKYA Kalulu. That's not just the mindset. It is turning out to be a description of my life experience. I know what I gotta do, I'm figuring out what more needs to be done, and I'm just out there 'chopping trees', 'doing so much work it will be impossible for me to not succeed', 'putting in the hours', 'building routines and executing them', 'erecting systems that fight decay, entropy'. I'm out there.
+- <b>Memorable moment / breakthrough / proud event</b>: Quite a memorable Sunday afternoon. I got to invest ~4 hours of my life into an online meeting with two good friends with whom I once shared a lot of memories. One now in Canada, the other in Germany. They provided me with a platform through which I now aim to `send ~1200 job applications` and `launch Futtech` comes `July 1st, 2027`. InshaAllah.
+- <b>Quote, inspiration, or personal reflection</b>: "People think through speech" — Jordan B. Peterson paraphase. Listening to the fellow I met at the gym. Listening to the guys during Sunday's "2026 recap". Giving them the platform for autobiographical description, revealing "who they are" to themselves, having someone off of whom their thoughts could bounce off. And having them do me the same favor. Grateful. Not taken for granted. Valued, highly. Considered sacred? Well, I've discovered myself to have a unique relationship with socialization.
 
 ---
 
