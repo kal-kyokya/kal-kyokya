@@ -54,11 +54,11 @@ Updated: {{ 07-Dec-26 }}
 
 ### 🔭 <b>3 Fails & Lessons Learned</b>
 1. **Failure:** Zongo.<br />
-**Lesson:** We progressed towards its deployment and have informed the projects' Lead Executive of our commitment to work through the festive period in order to have a working product come New year, we need to spending at least an hour a day, Codex does the heavy lifting, I just gotta show up.
-2. **Failure:** Second rate offerings.<br />
-**Lesson:** I haven't been fully reading the client's feedback, mostly passing it to ChatGPT to get the jist of what is being said, and focus on delivering work. That resulted in my oversight of the way load was balanced during the latest project which might have put a dent in our relationship. I've been feeling like the contract is exploitative. I was in search for any chance to ask for a bonus. That made me rush my decision, thinking "I should tell the 'truth' and not allow myself to become resentful".
-3. **Failure:** Avoidance.<br />
-**Lesson:** Still on that: "Lowering one's gaze", diverting my eyes, or straight up Avoidance? I've had moments where I couldn't tell these apart. I question my approach to the social from a "Minimum amount of interaction, maximum impact" lense. Doing less,... or avoiding to "do", to "be", maybe even to "feel"?.
+**Lesson:** 4 days till new year. It is imperative that I come through with the goods. I claimed deployment within this period. I can, I will, I must make it happen.
+2. **Failure:** Midnight bedtime.<br />
+**Lesson:** On days where there's no 11PM game for Matchday Damage, I have no excuse for not being in bed come midnight. Let's make that happen.
+3. **Failure:** The Truth.<br />
+**Lesson:** Still ain't fully owning up to my life story. Seeking to patch everything up, before I can freely, openly, in a carefree manner. Live well, distance your present from past failures. See what happens.
 
 ### 🌟 <b>Highlights of the Week</b>
 - <b>Memorable moment / breakthrough / proud event</b>: A breakthrough it is, realization that I still need to do better, with regards to 2.4M. But at the same time, I have come a long way. Have accumulate a significant amount of proof-of-work. Am currently earning, working, creating, exploring, experimenting, practicing, learning, consolidating my identity, values, principles. DLHI. The ideal, how far am I from him?
