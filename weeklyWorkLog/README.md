@@ -44,8 +44,8 @@ Updated: {{ 07-Dec-26 }}
 	8. Right after, with reference to YouTube, I ensured to looked into the [difference between tags and hashtags](https://www.google.com/search?q=difference+between+tag+and+hashtag).
 
 - **Job hunting**
-	- Submitted 3 proposals, with a 33% 'viewed by client' rate, got interviewed by none, hired by none, for jobs related to football, sport and game footage analysis/editing.
-	- Used my ChatGPT Pro plan to begin sending 3 job applications per day, based on everything the model "knows" about me. With the week ending with 7 job applications. 
+	- Submitted 1 proposal, with a 100% 'viewed by client' rate, got interviewed by one, (pending) hired by one, for jobs related to football, sport and game footage analysis/editing.
+	- Used my ChatGPT Pro plan to begin sending 6 job applications per day, based on everything the model "knows" about me. With the week ending with ~22 job applications.
 
 ### 🏆 <b>3 Wins and/or Achievements</b>
 1. Begin the "daily job application streak" whose number I plan on doubling from 3 to 6, moving forward.
