@@ -87,7 +87,7 @@ Updated: {{ 07-Dec-26 }}
 
 ---
 
-> _“.” — , "."_
+> _“Make friends with people who want the best for you.” — Jordan B. Peterson, "12 rules for life."_
 
 <!-- Let's update the log every Sunday. Let's Go! -->
 
